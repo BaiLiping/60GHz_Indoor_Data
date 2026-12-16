@@ -1,5 +1,5 @@
 {
-  "format": "indoor_radio_paths_v1",
+  "format": "indoor_radio_paths_v2",
   "frame_count": 45,
   "carrier_frequency_hz": 60000000000,
   "nominal_bandwidth_hz": 400000000,
@@ -8,7 +8,13 @@
   "survey": "survey.csv",
   "ordering": "Position number",
   "path_count": 565,
-  "component_count": 3892,
+  "component_count": 10609,
   "source_doi": "10.21227/xskh-dk87",
-  "credit": "README.md"
+  "credit": "README.md",
+  "original_component_count": 3892,
+  "additional_component_count": 6717,
+  "below_minus40_db": 8125,
+  "additional_peak_count": 1171,
+  "relative_gain_reference": "Strongest component in each frame",
+  "viewer": "visualizations/index.html"
 }
