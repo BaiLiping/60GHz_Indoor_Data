@@ -8,6 +8,20 @@ Open the downloaded HTML file in a browser. **Orange arrows leave the base stati
 
 The surveyed floor plan is flat. **Split levels** separates the two sets of horizontal rays for readability. Turn it off to use a common plane. The vertical offsets have no physical meaning. Each ray spans the full calibrated path length. Endpoints show range along a bearing. The separate interaction view shows possible direct and single-bounce paths.
 
+## Compare path sources
+
+Use **Path source** at the top of the viewer to switch sources at the same receiver position. **Survey components** keeps the original four selections. Choose **IEEE · 99.9%** to inspect the published paths directly, or select an I/Q run to compare its results with the published values. **Frame CSV** exports the current selection.
+
+| Path source | Rows over 45 positions | Origin |
+| --- | ---: | --- |
+| [IEEE · 99%](path_sets/ieee-p99.csv) | 267 | Published measurements |
+| [IEEE · 99.9%](path_sets/ieee-p99.9.csv) | 362 | Published measurements |
+| [IEEE · 99.99%](path_sets/ieee-p99.99.csv) | 362 | Published measurements |
+| [I/Q · MATLAB strongest beam](path_sets/iq-strongest.csv) | 45 | One coarse result per sweep using the supplied example |
+| [I/Q · 99.9% multipath](path_sets/iq-peaks.csv) | 152 | Independent run from the original recordings |
+
+These are separate views of the same recordings. They do not increase the survey component count. The [path tables and processing notes](path_sets/) describe the differences. For a bearing check, switch between **Arrivals** and **Departures**. The caption gives the selected direction in map coordinates.
+
 ## What is included
 
 | Viewer selection | Rows across 45 frames | Description |
@@ -17,7 +31,7 @@ The surveyed floor plan is flat. **Split levels** separates the two sets of hori
 | Paths | 565 | Original representative paths |
 | Extra peaks | 1,171 | Additional candidate peaks from a wider search of the same recordings |
 
-The last three selections are subsets of **All rows**. A weak component may be a sidelobe, a split peak, a delay-wrapped value or noise. A row is not a confirmed physical reflector. Long delays use a compressed axis in the profile by default. **Linear axis** restores a uniform scale. The displayed IEEE comparison uses the original representative paths only.
+The last three selections are subsets of **All rows**. A weak component may be a sidelobe, a split peak, a delay-wrapped value or noise. A row is not a confirmed physical reflector. Long delays use a compressed axis in the profile by default. **Linear axis** restores a uniform scale. Within **Survey components**, the IEEE comparison uses the original representative paths only.
 
 ![Survey delay and gain across 45 positions](visualizations/overview.png)
 
