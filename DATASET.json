@@ -1,0 +1,14 @@
+{
+  "format": "indoor_radio_paths_v1",
+  "frame_count": 45,
+  "carrier_frequency_hz": 60000000000,
+  "nominal_bandwidth_hz": 400000000,
+  "elevation_measured": false,
+  "frame_mapping": "frame_mapping.csv",
+  "survey": "survey.csv",
+  "ordering": "Position number",
+  "path_count": 565,
+  "component_count": 3892,
+  "source_doi": "10.21227/xskh-dk87",
+  "credit": "README.md"
+}
