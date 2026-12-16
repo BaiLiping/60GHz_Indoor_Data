@@ -858,7 +858,7 @@ function labels(){
   $("plot").setAttribute("aria-label",title+" at position "+f.position+". "+cap);
   $("pdp").setAttribute("aria-label","Calibrated delays in ns and relative gains in dB. "+idText(p)+" at "+fmt(p.ns,2)+" ns and "+fmt(p.gain,2)+" dB.");
   $("refLabel").lastChild.textContent=(isOrbit()||mode==="paths")?"IEEE delay marks":"IEEE p99.9";
-  $("refLabel").title="Show published estimates on plots";
+  $("refLabel").title="Show IEEE p99.9 reference paths on plots";
 }
 function table(){
   $("records").innerHTML=visible(frame()).map(p=>'<tr data-id="'+p.id+'"><td><button aria-label="Select '+idText(p)+'">'+
@@ -1031,9 +1031,9 @@ function init(){
   const value=Number(args.get("frame")??9);
   const c=db.comparison;
   $("credit").textContent="Adapted from the measurements and floor plan by E. Rastorgueva-Foi and colleagues, IEEE DataPort (2024). DOI 10.21227/xskh-dk87. CC BY 4.0.";
-  $("evaluation").textContent="Amber marks show the published IEEE p99.9 estimates from the same recordings. "+
+  $("evaluation").textContent="Amber marks show the IEEE p99.9 reference paths from the same recordings. "+
     c.matches+" of "+c.published+" reference paths match the original representative paths one-to-one within 1 m, 4.3° departure and 6.4° arrival. "+
-    "These are comparison estimates. A diamond beside a row indicates a match. The CSV keeps zero-based indices, with −1 for missing associations.";
+    "A diamond beside a row indicates a match. The CSV keeps zero-based indices, with −1 for missing associations.";
   choosePosition(Number.isInteger(value)?value:9,args.has("row")?Number(args.get("row")):null);
 }
 init();
